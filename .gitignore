@@ -1,0 +1,16 @@
+# Python and local environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Local experiment reruns
+results_reproduced/
+results_seed*/
+
+# Editor and OS files
+.DS_Store
+.idea/
+.vscode/
+*.swp
