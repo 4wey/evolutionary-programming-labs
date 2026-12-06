@@ -1,0 +1,39 @@
+{
+  "repair_bit": {
+    "best": 914.0,
+    "mean": 911.1,
+    "median": 914.0,
+    "std": 12.96919426949878,
+    "worst": 856.0,
+    "seconds": 0.09370879565831274,
+    "feasible": 1.0
+  },
+  "penalty_bit": {
+    "best": 914.0,
+    "mean": 890.15,
+    "median": 914.0,
+    "std": 27.05214263330414,
+    "worst": 861.0,
+    "seconds": 0.010685520840343087,
+    "feasible": 0.43698347107438024
+  },
+  "repair_bundle": {
+    "best": 914.0,
+    "mean": 914.0,
+    "median": 914.0,
+    "std": 0.0,
+    "worst": 914.0,
+    "seconds": 0.10652816452784464,
+    "feasible": 1.0
+  },
+  "random_repair": {
+    "best": 914.0,
+    "mean": 883.0,
+    "median": 884.0,
+    "std": 12.281779401339119,
+    "worst": 861.0,
+    "seconds": 0.253216035279911,
+    "feasible": 1.0
+  },
+  "upper_bound": 987.75
+}
