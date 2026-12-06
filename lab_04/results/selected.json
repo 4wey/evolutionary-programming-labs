@@ -1,0 +1,33 @@
+{
+  "method": "GA",
+  "seed": 1,
+  "genome": [
+    4,
+    1,
+    2,
+    1,
+    2
+  ],
+  "hyperparameters": {
+    "learning_rate": 1.0,
+    "l2": 0.001,
+    "momentum": 0.9,
+    "activation": "relu",
+    "init_scale": 1.5
+  },
+  "rule": "Первый GA-запуск с максимальным validation accuracy; test не используется",
+  "metrics": {
+    "method": "GA",
+    "seed": 1,
+    "validation_accuracy": 0.9236111111111112,
+    "seconds": 0.27407754212617874,
+    "evaluations": 72,
+    "training_steps": 5760,
+    "test_accuracy": 0.903448275862069,
+    "test_balanced_accuracy": 0.9033333333333333,
+    "test_tn": 68,
+    "test_fp": 7,
+    "test_fn": 7,
+    "test_tp": 63
+  }
+}

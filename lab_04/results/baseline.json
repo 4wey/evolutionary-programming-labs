@@ -1,0 +1,18 @@
+{
+  "Majority": {
+    "accuracy": 0.5172413793103449,
+    "balanced_accuracy": 0.5,
+    "tn": 75,
+    "fp": 0,
+    "fn": 70,
+    "tp": 0
+  },
+  "Logistic": {
+    "accuracy": 0.5241379310344828,
+    "balanced_accuracy": 0.5228571428571429,
+    "tn": 42,
+    "fp": 33,
+    "fn": 36,
+    "tp": 34
+  }
+}

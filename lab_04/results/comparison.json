@@ -1,0 +1,46 @@
+{
+  "ES": {
+    "validation_accuracy": {
+      "mean_difference": 0.004166666666666685,
+      "ci95_percentile": [
+        0.001388888888888895,
+        0.006944444444444483
+      ],
+      "wins": 13,
+      "ties": 14,
+      "losses": 3
+    },
+    "test_accuracy": {
+      "mean_difference": 0.010344827586206902,
+      "ci95_percentile": [
+        0.002298850574712637,
+        0.017931034482758623
+      ],
+      "wins": 17,
+      "ties": 5,
+      "losses": 8
+    }
+  },
+  "Random": {
+    "validation_accuracy": {
+      "mean_difference": 0.006481481481481492,
+      "ci95_percentile": [
+        0.0023148148148148103,
+        0.01087962962962965
+      ],
+      "wins": 12,
+      "ties": 14,
+      "losses": 4
+    },
+    "test_accuracy": {
+      "mean_difference": 0.006896551724137915,
+      "ci95_percentile": [
+        -0.0002298850574712871,
+        0.013793103448275834
+      ],
+      "wins": 18,
+      "ties": 4,
+      "losses": 8
+    }
+  }
+}
