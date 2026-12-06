@@ -1,0 +1,9 @@
+{
+  "student": "Пичугин Станислав Александрович", "group": "Б24-507",
+  "N": 21, "Q": 0, "Y": 26, "variant": 4, "dimension": 9,
+  "lower": -32.768, "upper": 32.768, "population": 80,
+  "budget": 40080, "seeds": [1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20],
+  "tournament": 3, "elite": 2, "crossover_probability": 0.9,
+  "blx_alpha": 0.5, "mutation_probability": 0.1111111111111111,
+  "sigma_start": [1.0, 3.0], "sigma_end_ratio": 0.01
+}
